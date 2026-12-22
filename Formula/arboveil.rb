@@ -2,27 +2,27 @@ class Arboveil < Formula
   desc "Fast, isolated development worktrees for agents and developers"
   homepage "https://github.com/niks0501/arboveil"
   license "MIT"
-  version "0.2.1"
+  version "0.2.2"
 
   on_macos do
     on_arm do
       url "https://github.com/niks0501/arboveil/releases/download/v#{version}/arboveil_#{version}_darwin_arm64.tar.gz"
-      sha256 "9f53c09a36657e8bb3a0f810215c018641c3d38d654a7176ec6222e1a1b153cb"
+      sha256 "86382caaa4a28dd73fb4ba3ca3e64045d60281daaaaf488e590a165cebf7ef34"
     end
     on_intel do
       url "https://github.com/niks0501/arboveil/releases/download/v#{version}/arboveil_#{version}_darwin_amd64.tar.gz"
-      sha256 "673eb1bd8a1ce1c07b75e775e8f7cdc370378aff346eac7bd59ed8cde8f2f4cd"
+      sha256 "f87e07a3dcfa0eec8375f1833dd83aa4f27542720096fdaccc8f7ca38757b7e0"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/niks0501/arboveil/releases/download/v#{version}/arboveil_#{version}_linux_arm64.tar.gz"
-      sha256 "27061334e25657d24fe03d1ea25c4a089bf4bf78bf7aa6f1b394506c32155684"
+      sha256 "ca8720049d7c001528e7db22ce802e127418adeef7ed176f77146eb558cae06e"
     end
     on_intel do
       url "https://github.com/niks0501/arboveil/releases/download/v#{version}/arboveil_#{version}_linux_amd64.tar.gz"
-      sha256 "f54fb509ab370808590194aad07d06b7a5c3fca4e1f26b1ded999061be2d163c"
+      sha256 "265a84b882d912842ba2d8a2b0680006f88fef355bcad97f0fcaef9b6438b15e"
     end
   end
 
